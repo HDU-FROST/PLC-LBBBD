@@ -1,0 +1,11 @@
+[project]
+name = "plc-sdk"
+version = "0.1.0"
+description = "CASS PLC AA55 帧协议 Python SDK 与联调工具（纯标准库）"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+# 这是一个「工具/脚本」工程，不需要被当成可安装的包构建。
+[tool.uv]
+package = false

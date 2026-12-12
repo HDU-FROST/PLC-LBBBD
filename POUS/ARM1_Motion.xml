@@ -1,0 +1,5381 @@
+<POU name="ARM1_Motion" pageType="COMMON" language="LD" type="PROGRAM">
+  <LadderDiagram>
+    <Page>
+      <Width>3696</Width>
+      <Height>31000</Height>
+      <StartBusbar>48</StartBusbar>
+      <EndBusbar>848</EndBusbar>
+      <UnitSize>48</UnitSize>
+      <ControlCount>21</ControlCount>
+      <MaxID>21</MaxID>
+    </Page>
+    <Object Type="LD">
+      <Location>52,2668</Location>
+      <Index>0,38</Index>
+      <IndexWidth>5</IndexWidth>
+      <ID>1</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_MoveSingleJointSW</VarName>
+      <Address>M4070</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>137,2708</Position>
+      </IPin>
+      <OPin>
+        <Position>158,2708</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="13">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>66,1618</Location>
+      <Index>0,23</Index>
+      <IndexWidth>5</IndexWidth>
+      <ID>2</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_PTPMoveRelSW</VarName>
+      <Address>M4054</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>137,1658</Position>
+      </IPin>
+      <OPin>
+        <Position>158,1658</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="18">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>64,1268</Location>
+      <Index>0,18</Index>
+      <IndexWidth>5</IndexWidth>
+      <ID>3</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_PTPMoveAbsSW</VarName>
+      <Address>M4046</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>137,1308</Position>
+      </IPin>
+      <OPin>
+        <Position>158,1308</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="5">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>58,778</Location>
+      <Index>0,11</Index>
+      <IndexWidth>6</IndexWidth>
+      <ID>4</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_moveTCPContinuousSW</VarName>
+      <Address>M4027</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>157,818</Position>
+      </IPin>
+      <OPin>
+        <Position>178,818</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="17">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>426,1260</Location>
+      <Index>5,18</Index>
+      <IndexWidth>13</IndexWidth>
+      <ID>5</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_MovePTPAbsolute</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_MovePTPAbs</VarName>
+      <Address>VD2043360</Address>
+      <IPin>
+        <Position>442,1308</Position>
+      </IPin>
+      <OPin>
+        <Position>610,1308</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="11">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Execute">
+          <VarName>ARM1_PTPMoveAbsExe</VarName>
+          <Address>M4047</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="CoordSystem">
+          <VarName>ARM1_PTPMoveAbsCoord</VarName>
+          <Address>VD1346256</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="TargetPos">
+          <VarName>&amp;ARM1_PTPMoveAbsTargetTCP[1]</VarName>
+          <Address>&amp;ARM1_PTPMoveAbsTargetTCP[STARTID1ENDID-(1)]</Address>
+          <VarType>&amp;REAL</VarType>
+        </InVar>
+        <InVar Name="Velocity">
+          <VarName>ARM1_jointSpeed</VarName>
+          <Address>VD1346150</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Acceleration">
+          <VarName>ARM1_jointAcc</VarName>
+          <Address>VD1346154</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Jerk">
+          <VarName>ARM1_jointJerk</VarName>
+          <Address>VD1346160</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="TimeMode">
+          <VarName>ARM1_timeMode</VarName>
+          <Address>M4001</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="TimeSecond">
+          <VarName>ARM1_timeSecond</VarName>
+          <Address>VD1346200</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="BufferMode">
+          <VarName>ARM1_bufferMode</VarName>
+          <Address>VD1346144</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="TransitionParam">
+          <VarName>ARM1_transParam</VarName>
+          <Address>VD1346204</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="5">
+        <OutVar Name="Done">
+          <VarName>ARM1_PTPMoveAbsDone</VarName>
+          <Address>M4050</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Busy">
+          <VarName>ARM1_PTPMoveAbsBusy</VarName>
+          <Address>M4051</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Wait">
+          <VarName>ARM1_PTPMoveAbsWait</VarName>
+          <Address>M4052</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_PTPMoveAbsError</VarName>
+          <Address>M4053</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_PTPMoveAbsErrorID</VarName>
+          <Address>VD1346310</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="33">
+        <middleVAR>
+          <middleVARName>lastExe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axesGroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>coordSystem</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>bufferMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>trainsitionMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>transitionParam</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupSetOverride1</middleVARName>
+          <middleType>MC_GroupSetOverride</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>velfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>accfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jerfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbs1</middleVARName>
+          <middleType>MC_MoveDirectAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsExe1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsDone1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsBusy1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsAct1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsCmdAbd1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsError1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsErrorID1</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbs2</middleVARName>
+          <middleType>MC_MoveDirectAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsExe2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsDone2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsBusy2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsAct2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsCmdAbd2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsError2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsErrorID2</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupReadActualPosition1</middleVARName>
+          <middleType>MC_GroupReadActualPosition</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>actTCP</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>debug</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>nouse_b</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>nouse_ub</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>debug_print</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="LD">
+      <Location>214,218</Location>
+      <Index>4,3</Index>
+      <IndexWidth>3</IndexWidth>
+      <ID>6</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NR_Coil</TypeText>
+      <type>R</type>
+      <subtype>ControlLibrary.Cass.R</subtype>
+      <VarName>ARM1_stopExe</VarName>
+      <RNum>M4003</RNum>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>252,258</Position>
+      </IPin>
+      <OPin>
+        <Position>283,258</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAAB8AAAA8CAYAAACelmGhAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAADVSURBVFhH7c3RDcMgDARQ9l8kQ3WF7pCKtkQIHfbZwN89KR85znYRERERERGRqHv4IlZmy3293s9X/38xLT2fHhyE94QHHPQ+uhhE7aVKCe5et7DI3G8+bjDdP33YDN6B4QHwDgwNrdN/DHgHho6xQ82gOzB0jB1qBt2BoaP12H4F78DQ0TpMt4F3YOjoO0y/gndgaGidvkfNoTswPADegeEB8A4MD5jemT5sYu43Hzdw97uFJGovVUqg99JFUnhfeGAivSc9+Lc6/x3ov4iVWZETSvkAKUaj/Tq6GrcAAAAASUVORK5CYII=</Image>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>51,288</Location>
+      <Index>0,4</Index>
+      <IndexWidth>5</IndexWidth>
+      <ID>7</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_moveContinuousSW</VarName>
+      <Address>M4007</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>137,328</Position>
+      </IPin>
+      <OPin>
+        <Position>158,328</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="16">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>49,218</Location>
+      <Index>0,3</Index>
+      <IndexWidth>3</IndexWidth>
+      <ID>8</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_stopError</VarName>
+      <Address>M4006</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>97,258</Position>
+      </IPin>
+      <OPin>
+        <Position>118,258</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="6">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>67,78</Location>
+      <Index>0,1</Index>
+      <IndexWidth>4</IndexWidth>
+      <ID>9</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_stopDone</VarName>
+      <Address>M4004</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>117,118</Position>
+      </IPin>
+      <OPin>
+        <Position>138,118</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="6">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>54,8</Location>
+      <Index>0,0</Index>
+      <IndexWidth>3</IndexWidth>
+      <ID>10</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_stopSW</VarName>
+      <Address>M4002</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>97,48</Position>
+      </IPin>
+      <OPin>
+        <Position>118,48</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="15">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="LD">
+      <Location>63,1968</Location>
+      <Index>0,28</Index>
+      <IndexWidth>5</IndexWidth>
+      <ID>11</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_MoveLineAbsSW</VarName>
+      <Address>M4062</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>137,2008</Position>
+      </IPin>
+      <OPin>
+        <Position>158,2008</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="21">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>423,2310</Location>
+      <Index>5,33</Index>
+      <IndexWidth>13</IndexWidth>
+      <ID>12</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_MoveLinearRelative</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_MoveLinearRel</VarName>
+      <Address>VD2701610</Address>
+      <IPin>
+        <Position>439,2358</Position>
+      </IPin>
+      <OPin>
+        <Position>607,2358</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="10">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Execute">
+          <VarName>ARM1_MoveLineRelExe</VarName>
+          <Address>M4077</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Distance">
+          <VarName>&amp;ARM1_MoveLineRelDistance[1]</VarName>
+          <Address>&amp;ARM1_MoveLineRelDistance[STARTID1ENDID-(1)]</Address>
+          <VarType>&amp;REAL</VarType>
+        </InVar>
+        <InVar Name="Velocity">
+          <VarName>ARM1_toolSpeed</VarName>
+          <Address>VD1346164</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Acceleration">
+          <VarName>ARM1_toolAcc</VarName>
+          <Address>VD1346170</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Jerk">
+          <VarName>0</VarName>
+          <Address>K0</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="TimeMode">
+          <VarName>ARM1_timeMode</VarName>
+          <Address>M4001</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="TimeSecond">
+          <VarName>ARM1_timeSecond</VarName>
+          <Address>VD1346200</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="BufferMode">
+          <VarName>ARM1_bufferMode</VarName>
+          <Address>VD1346144</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="TransitionParam">
+          <VarName>ARM1_transParam</VarName>
+          <Address>VD1346204</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="5">
+        <OutVar Name="Done">
+          <VarName>ARM1_MoveLineRelDone</VarName>
+          <Address>M4100</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Busy">
+          <VarName>ARM1_MoveLineRelBusy</VarName>
+          <Address>M4101</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Wait">
+          <VarName>ARM1_MoveLineRelWait</VarName>
+          <Address>M4102</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_MoveLineRelError</VarName>
+          <Address>M4103</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_MoveLineRelErrorID</VarName>
+          <Address>VD1346460</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="27">
+        <middleVAR>
+          <middleVARName>AxesGroup_TCP_Motion_Aimpos</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbs1</middleVARName>
+          <middleType>MC_MoveLinearAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsExe1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsDone1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsBusy1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsAct1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsCmdAbd1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsError1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsErrorID1</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbs2</middleVARName>
+          <middleType>MC_MoveLinearAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsExe2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsDone2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsBusy2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsAct2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsCmdAbd2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsError2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsErrorID2</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>lastExe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axesGroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>bufferMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>trainsitionMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>transitionParam</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>vel</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>acc</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jerk</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>targetTcp</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>465,2660</Location>
+      <Index>6,38</Index>
+      <IndexWidth>14</IndexWidth>
+      <ID>13</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_MoveSingleJoint</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_MoveSingleJoint</VarName>
+      <Address>VD2700430</Address>
+      <IPin>
+        <Position>481,2708</Position>
+      </IPin>
+      <OPin>
+        <Position>649,2708</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="10">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="JointNumber">
+          <VarName>ARM1_MoveSingleJointNum</VarName>
+          <Address>VD1346412</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Execute">
+          <VarName>ARM1_MoveSingleJointExe</VarName>
+          <Address>M4071</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="IsAbsolute">
+          <VarName>ARM1_MoveSingleJointIsAbs</VarName>
+          <Address>M4072</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="TargetAngle">
+          <VarName>ARM1_MoveSingleJointTarget</VarName>
+          <Address>VD1346414</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Velocity">
+          <VarName>ARM1_jointSpeed</VarName>
+          <Address>VD1346150</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Acceleration">
+          <VarName>ARM1_jointAcc</VarName>
+          <Address>VD1346154</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="TimeMode">
+          <VarName>ARM1_timeMode</VarName>
+          <Address>M4001</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="TimeSecond">
+          <VarName>ARM1_timeSecond</VarName>
+          <Address>VD1346200</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="BufferMode">
+          <VarName>ARM1_bufferMode</VarName>
+          <Address>VD1346144</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+      </Input>
+      <Output Count="4">
+        <OutVar Name="Done">
+          <VarName>ARM1_MoveSingleJointDone</VarName>
+          <Address>M4073</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Busy">
+          <VarName>ARM1_MoveSingleJointBusy</VarName>
+          <Address>M4074</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_MoveSingleJointError</VarName>
+          <Address>M4075</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_MoveSingleJointErrorID</VarName>
+          <Address>VD1346420</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="23">
+        <middleVAR>
+          <middleVARName>Axis_now_postion</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_Axis_Sum_In_Group</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axis_num</middleVARName>
+          <middleType>SINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>JointDirection</middleVARName>
+          <middleType>SINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>JointOffset</middleVARName>
+          <middleType>DINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>JointGearRatio</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0</middleVARName>
+          <middleType>MC_MoveAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_exe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_target_pulse</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_vel</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_acc</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_dec</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_jerk</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_buff</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_bus</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_act</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_abr</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_err</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mabs0_eid</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axesGroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>execute_last</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>target_angle</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="LD">
+      <Location>65,2318</Location>
+      <Index>0,33</Index>
+      <IndexWidth>5</IndexWidth>
+      <ID>14</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_MoveLineRelSW</VarName>
+      <Address>M4076</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>137,2358</Position>
+      </IPin>
+      <OPin>
+        <Position>158,2358</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="12">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>491,0</Location>
+      <Index>8,0</Index>
+      <IndexWidth>11</IndexWidth>
+      <ID>15</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_Stop</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_stop</VarName>
+      <Address>VD1350270</Address>
+      <IPin>
+        <Position>507,48</Position>
+      </IPin>
+      <OPin>
+        <Position>675,48</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="4">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Execute">
+          <VarName>ARM1_stopExe</VarName>
+          <Address>M4003</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Deceleration">
+          <VarName>ARM1_stopDec</VarName>
+          <Address>VD1346220</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Jerk">
+          <VarName>ARM1_stopJerk</VarName>
+          <Address>VD1346224</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="4">
+        <OutVar Name="Done">
+          <VarName>ARM1_stopDone</VarName>
+          <Address>M4004</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Busy">
+          <VarName>ARM1_stopBusy</VarName>
+          <Address>M4005</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_stopError</VarName>
+          <Address>M4006</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_stopErrorID</VarName>
+          <Address>VD1346230</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="37">
+        <middleVAR>
+          <middleVARName>AxesGroup_Axis_Sum_In_Group</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_Axis_Num_In_Group</middleVARName>
+          <middleType>ARRAY[0..7] OF SINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_Run_Number</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axisgroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>lastExe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>WRParRes</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>maxdec</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>maxjer</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>dece</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jerk</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>FB_init</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_exec</middleVARName>
+          <middleType>ARRAY[1..6] OF BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_1</middleVARName>
+          <middleType>MC_Stop</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_done_1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_error_1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_errorid_1</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_2</middleVARName>
+          <middleType>MC_Stop</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_done_2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_error_2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_errorid_2</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_3</middleVARName>
+          <middleType>MC_Stop</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_done_3</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_error_3</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_errorid_3</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_4</middleVARName>
+          <middleType>MC_Stop</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_done_4</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_error_4</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_errorid_4</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_5</middleVARName>
+          <middleType>MC_Stop</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_done_5</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_error_5</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_errorid_5</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_6</middleVARName>
+          <middleType>MC_Stop</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_done_6</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_error_6</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>stop_errorid_6</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>430,280</Location>
+      <Index>6,4</Index>
+      <IndexWidth>13</IndexWidth>
+      <ID>16</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_MoveContinuous</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_moveContinuous</VarName>
+      <Address>VD1352660</Address>
+      <IPin>
+        <Position>446,328</Position>
+      </IPin>
+      <OPin>
+        <Position>614,328</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="18">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="StepMode">
+          <VarName>ARM1_stepEnable</VarName>
+          <Address>M4010</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="StepAngle">
+          <VarName>ARM1_stepLengthAngle</VarName>
+          <Address>VD1346240</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Joint1Up">
+          <VarName>ARM1_J1Up</VarName>
+          <Address>M4013</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint1Down">
+          <VarName>ARM1_J1Down</VarName>
+          <Address>M4014</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint2Up">
+          <VarName>ARM1_J2Up</VarName>
+          <Address>M4015</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint2Down">
+          <VarName>ARM1_J2Down</VarName>
+          <Address>M4016</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint3Up">
+          <VarName>ARM1_J3Up</VarName>
+          <Address>M4017</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint3Down">
+          <VarName>ARM1_J3Down</VarName>
+          <Address>M4020</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint4Up">
+          <VarName>ARM1_J4Up</VarName>
+          <Address>M4021</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint4Down">
+          <VarName>ARM1_J4Down</VarName>
+          <Address>M4022</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint5Up">
+          <VarName>ARM1_J5Up</VarName>
+          <Address>M4023</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint5Down">
+          <VarName>ARM1_J5Down</VarName>
+          <Address>M4024</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint6Up">
+          <VarName>ARM1_J6Up</VarName>
+          <Address>M4025</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Joint6Down">
+          <VarName>ARM1_J6Down</VarName>
+          <Address>M4026</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="Velocity">
+          <VarName>ARM1_teachSpeedAngle</VarName>
+          <Address>VD1346250</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Acceleration">
+          <VarName>ARM1_teachSpeedAngle</VarName>
+          <Address>VD1346250</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Jerk">
+          <VarName>0</VarName>
+          <Address>K0</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="3">
+        <OutVar Name="Busy">
+          <VarName>ARM1_moveContinuousBusy</VarName>
+          <Address>M4011</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_moveContinuousError</VarName>
+          <Address>M4012</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_moveContinuousErrorID</VarName>
+          <Address>VD1346232</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="39">
+        <middleVAR>
+          <middleVARName>AxesGroup_Axis_Sum_In_Group</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_Axis_Num_In_Group</middleVARName>
+          <middleType>ARRAY[0..7] OF SINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_JointLimits</middleVARName>
+          <middleType>ARRAY[1..16] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>JointLimits</middleVARName>
+          <middleType>ARRAY[1..12] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axisgroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>run_flag</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>JUp</middleVARName>
+          <middleType>ARRAY[1..6] OF BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>JDown</middleVARName>
+          <middleType>ARRAY[1..6] OF BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MoveSignal</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MoveSignal_last</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MoveSignal_count</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupReadActualPosition1</middleVARName>
+          <middleType>MC_GroupReadActualPosition</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jointPos</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gha_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupSetOverride1</middleVARName>
+          <middleType>MC_GroupSetOverride</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>velf</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>accf</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jerf</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_MoveDirectRelative1</middleVARName>
+          <middleType>MC_MoveDirectRelative</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mdr1_exe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>joint_dis</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mdr1_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mdr1_bus</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mdr1_act</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mdr1_com</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mdr1_err</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mdr1_errid</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupHalt1</middleVARName>
+          <middleType>MC_GroupHalt</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gha_exe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>hal1_dec</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>hal1_jer</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gh1_bus</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gh1_act</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gh1_abr</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gh1_err</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gh1_eid</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>nouse</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>debug</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>461,770</Location>
+      <Index>7,11</Index>
+      <IndexWidth>13</IndexWidth>
+      <ID>17</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_MoveTCPContinuous</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_moveTCPContinuous</VarName>
+      <Address>VD1423330</Address>
+      <IPin>
+        <Position>477,818</Position>
+      </IPin>
+      <OPin>
+        <Position>645,818</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="18">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="StepMode">
+          <VarName>ARM1_stepEnable</VarName>
+          <Address>M4010</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="StepLength">
+          <VarName>ARM1_stepLengthLine</VarName>
+          <Address>VD1346234</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="StepAngle">
+          <VarName>ARM1_stepLengthAngle</VarName>
+          <Address>VD1346240</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="XUp">
+          <VarName>ARM1_XUp</VarName>
+          <Address>M4030</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="XDown">
+          <VarName>ARM1_XDown</VarName>
+          <Address>M4031</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="YUp">
+          <VarName>ARM1_YUp</VarName>
+          <Address>M4032</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="YDown">
+          <VarName>ARM1_YDown</VarName>
+          <Address>M4037</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="ZUp">
+          <VarName>ARM1_ZUp</VarName>
+          <Address>M4033</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="ZDown">
+          <VarName>ARM1_ZDown</VarName>
+          <Address>M4040</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="RXUp">
+          <VarName>ARM1_RXUp</VarName>
+          <Address>M4034</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="RXDown">
+          <VarName>ARM1_RXDown</VarName>
+          <Address>M4041</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="RYUp">
+          <VarName>ARM1_RYUp</VarName>
+          <Address>M4035</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="RYDown">
+          <VarName>ARM1_RYDown</VarName>
+          <Address>M4042</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="RZUp">
+          <VarName>ARM1_RZUp</VarName>
+          <Address>M4036</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="RZDown">
+          <VarName>ARM1_RZDown</VarName>
+          <Address>M4043</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="LineVelocity">
+          <VarName>ARM1_teachSpeedLine</VarName>
+          <Address>VD1346244</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="AngleVelocity">
+          <VarName>ARM1_teachSpeedAngle</VarName>
+          <Address>VD1346250</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="3">
+        <OutVar Name="Busy">
+          <VarName>ARM1_moveTCPContinuousBusy</VarName>
+          <Address>M4044</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_moveTCPContinuousError</VarName>
+          <Address>M4045</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_moveTCPContinuousErrorID</VarName>
+          <Address>VD1346254</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="103">
+        <middleVAR>
+          <middleVARName>AxesGroup_Kin_Transform</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_DenHartA</middleVARName>
+          <middleType>ARRAY[1..9] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_DenHartD</middleVARName>
+          <middleType>ARRAY[1..9] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>AxesGroup_JointLimits</middleVARName>
+          <middleType>ARRAY[1..16] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupReadActualPosition0</middleVARName>
+          <middleType>MC_GroupReadActualPosition</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupReadActualPosition1</middleVARName>
+          <middleType>MC_GroupReadActualPosition</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>NowTCP</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>NowAngles</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>FB_MCS_ACS_KinTransform1</middleVARName>
+          <middleType>FB_MCS_ACS_KinTransform</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>IK_target</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>IK_err</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>IK_errid</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_MoveLinearAbsolute0</middleVARName>
+          <middleType>MC_MoveLinearAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_exe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_dis</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mla_pos</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>vel</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>acc</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>dec</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jer</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_bus</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_act</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_com</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_err</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_errid</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_PathSelect0</middleVARName>
+          <middleType>MC_PathSelect</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>pas_exe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>pada</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>pathData</middleVARName>
+          <middleType>ARRAY[0..901] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>pas_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>pas_bus</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>pas_err</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>pas_errid</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_MovePath0</middleVARName>
+          <middleType>MC_MovePath</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mpa_exe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mpa_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mpa_bus</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mpa_act</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mpa_com</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mpa_err</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mpa_errid</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupHalt0</middleVARName>
+          <middleType>MC_GroupHalt</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gh_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>Axis_maxdec</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axisgroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MoveSingal</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>Tcp_Move</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>TcpMove_last</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>Posture</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>posNega</middleVARName>
+          <middleType>ARRAY[1..6] OF SINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>StepDistR</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>point_temp_num</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>point_num</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>Find_Point</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>xyz_dist</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>rxyz_dist</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>DistX</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>DistY</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>DistZ</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>DistRX</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>DistRY</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>DistRZ</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>INT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>j</middleVARName>
+          <middleType>INT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>k</middleVARName>
+          <middleType>INT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>m</middleVARName>
+          <middleType>INT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>ui</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>X_temp</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>Y_temp</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>Z_temp</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>RX_temp</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>RY_temp</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>RZ_temp</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>FindWrongCount</middleVARName>
+          <middleType>INT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>buf</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>tran</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>trap</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>trap0</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>del_time</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>LastAngles</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gst_exe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>gst_don</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>hal_dec</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>ChangeAngles</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>TempChange</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>x_low</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>y_low</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>z_low</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>rx_low</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>ry_low</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>rz_low</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>x_high</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>y_high</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>z_high</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>rx_high</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>ry_high</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>rz_high</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>flag_temp</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>point_flag</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>mlr_exeLast</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>nouse</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>nouse_usint</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>423,1610</Location>
+      <Index>5,23</Index>
+      <IndexWidth>13</IndexWidth>
+      <ID>18</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_MovePTPRelative</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_PTPMoveRel</VarName>
+      <Address>VD2162330</Address>
+      <IPin>
+        <Position>439,1658</Position>
+      </IPin>
+      <OPin>
+        <Position>607,1658</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="11">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Execute">
+          <VarName>ARM1_PTPMoveRelExe</VarName>
+          <Address>M4055</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="CoordSystem">
+          <VarName>ARM1_PTPMoveRelCoord</VarName>
+          <Address>VD1346312</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Distance">
+          <VarName>&amp;ARM1_PTPMoveRelDistance[1]</VarName>
+          <Address>&amp;ARM1_PTPMoveRelDistance[STARTID1ENDID-(1)]</Address>
+          <VarType>&amp;REAL</VarType>
+        </InVar>
+        <InVar Name="Velocity">
+          <VarName>ARM1_jointSpeed</VarName>
+          <Address>VD1346150</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Acceleration">
+          <VarName>ARM1_jointAcc</VarName>
+          <Address>VD1346154</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Jerk">
+          <VarName>0</VarName>
+          <Address>K0</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="TimeMode">
+          <VarName>ARM1_timeMode</VarName>
+          <Address>M4001</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="TimeSecond">
+          <VarName>ARM1_timeSecond</VarName>
+          <Address>VD1346200</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="BufferMode">
+          <VarName>ARM1_bufferMode</VarName>
+          <Address>VD1346144</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="TransitionParam">
+          <VarName>ARM1_transParam</VarName>
+          <Address>VD1346204</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="5">
+        <OutVar Name="Done">
+          <VarName>ARM1_PTPMoveRelDone</VarName>
+          <Address>M4056</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Busy">
+          <VarName>ARM1_PTPMoveRelBusy</VarName>
+          <Address>M4057</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Wait">
+          <VarName>ARM1_PTPMoveRelWait</VarName>
+          <Address>M4060</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_PTPMoveRelError</VarName>
+          <Address>M4061</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_PTPMoveRelErrorID</VarName>
+          <Address>VD1346350</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="30">
+        <middleVAR>
+          <middleVARName>AxesGroup_TCP_Motion_Aimpos</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupSetOverride1</middleVARName>
+          <middleType>MC_GroupSetOverride</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>velfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>accfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jerfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>target_pos</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbs1</middleVARName>
+          <middleType>MC_MoveDirectAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsExe1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsDone1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsBusy1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsAct1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsCmdAbd1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsError1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsErrorID1</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbs2</middleVARName>
+          <middleType>MC_MoveDirectAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsExe2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsDone2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsBusy2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsAct2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsCmdAbd2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsError2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsErrorID2</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>lastExe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axesGroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>bufferMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>trainsitionMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>transitionParam</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>coordSystem</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>debug</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>463,3010</Location>
+      <Index>6,43</Index>
+      <IndexWidth>10</IndexWidth>
+      <ID>19</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_TouchToMove</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_TouchToMove</VarName>
+      <Address>VD3300750</Address>
+      <IPin>
+        <Position>479,3058</Position>
+      </IPin>
+      <OPin>
+        <Position>647,3058</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="7">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Execute">
+          <VarName>ARM1_TouchToMoveEnable</VarName>
+          <Address>M4105</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="CoordSystem">
+          <VarName>ARM1_PTPMoveAbsCoord</VarName>
+          <Address>VD1346256</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="TargetPos">
+          <VarName>&amp;ARM1_PTPMoveAbsTargetTCP[1]</VarName>
+          <Address>&amp;ARM1_PTPMoveAbsTargetTCP[STARTID1ENDID-(1)]</Address>
+          <VarType>&amp;REAL</VarType>
+        </InVar>
+        <InVar Name="Velocity">
+          <VarName>ARM1_jointSpeed</VarName>
+          <Address>VD1346150</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Acceleration">
+          <VarName>ARM1_jointAcc</VarName>
+          <Address>VD1346154</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Jerk">
+          <VarName>ARM1_jointJerk</VarName>
+          <Address>VD1346160</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="4">
+        <OutVar Name="Done">
+          <VarName>NULL</VarName>
+          <Address>NULL</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Busy">
+          <VarName>NULL</VarName>
+          <Address>NULL</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>NULL</VarName>
+          <Address>NULL</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>NULL</VarName>
+          <Address>NULL</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="23">
+        <middleVAR>
+          <middleVARName>AxesGroup_State</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>lastExe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axesGroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>coordSystem</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupHalt1</middleVARName>
+          <middleType>MC_GroupHalt</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>grouphaltExe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>grouphaltDone</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupSetOverride1</middleVARName>
+          <middleType>MC_GroupSetOverride</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>velfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>accfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jerfactor</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbs1</middleVARName>
+          <middleType>MC_MoveDirectAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsExe1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsDone1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsBusy1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsAct1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsCmdAbd1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsError1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>movePTPAbsErrorID1</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>debug</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>nouse_ub</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>debug_print</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <Object Type="LD">
+      <Location>60,3018</Location>
+      <Index>0,43</Index>
+      <IndexWidth>5</IndexWidth>
+      <ID>20</ID>
+      <ToolBox>LD</ToolBox>
+      <TypeText>NO_Contact</TypeText>
+      <type>NO</type>
+      <subtype>ControlLibrary.NO</subtype>
+      <VarName>ARM1_TouchToMoveSW</VarName>
+      <Address>M4104</Address>
+      <JumpText>
+      </JumpText>
+      <IPin>
+        <Position>137,3058</Position>
+      </IPin>
+      <OPin>
+        <Position>158,3058</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT>
+          <RefID ID="19">IN</RefID>
+        </OUT>
+      </Connect>
+      <Image>iVBORw0KGgoAAAANSUhEUgAAABUAAAA8CAYAAACJtPFoAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAAJcEhZcwAACxMAAAsTAQCanBgAAACBSURBVFhH7cuxCcMAEARB9d+Ii3IL7kGOJBwMhkXpDTw8B3vMzMzMzCMnrmB/vt6f+64xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYM8xYH89v1c87Wf+O44vPWtIcbDAJikAAAAASUVORK5CYII=</Image>
+      <Start>True</Start>
+      <End>False</End>
+      <Size>96,48</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+    </Object>
+    <Object Type="FBD" codeType="IL" FuncOrFuncBlock="FuncBlock">
+      <Location>446,1960</Location>
+      <Index>5,28</Index>
+      <IndexWidth>14</IndexWidth>
+      <ID>21</ID>
+      <ToolBox>VisionTeachM</ToolBox>
+      <TypeText>VTM_MoveLinearAbsolute</TypeText>
+      <type>UserDefinedControlMore</type>
+      <subtype>ControlLibrary.Cass.UserDefinedControl</subtype>
+      <VarName>ARM1_MoveLinearAbs</VarName>
+      <Address>VD2300560</Address>
+      <IPin>
+        <Position>462,2008</Position>
+      </IPin>
+      <OPin>
+        <Position>630,2008</Position>
+      </OPin>
+      <Connect inPinLabel="" outPinLabel="">
+        <IN />
+        <OUT />
+      </Connect>
+      <ControlColor>LightBlue</ControlColor>
+      <Input Count="11">
+        <InVar Name="AxesGroup">
+          <VarName>ARM1_axesGroupNum</VarName>
+          <Address>VD1346766</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="Execute">
+          <VarName>ARM1_MoveLineAbsExe</VarName>
+          <Address>M4063</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="TargetTCP">
+          <VarName>&amp;ARM1_MoveLineAbsTargetTCP[1]</VarName>
+          <Address>&amp;ARM1_MoveLineAbsTargetTCP[STARTID1ENDID-(1)]</Address>
+          <VarType>&amp;REAL</VarType>
+        </InVar>
+        <InVar Name="Velocity">
+          <VarName>ARM1_toolSpeed</VarName>
+          <Address>VD1346164</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Acceleration">
+          <VarName>ARM1_toolAcc</VarName>
+          <Address>VD1346170</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="Jerk">
+          <VarName>ARM1_toolJerk</VarName>
+          <Address>VD1346174</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="TimeMode">
+          <VarName>ARM1_timeMode</VarName>
+          <Address>M4001</Address>
+          <VarType>BOOL</VarType>
+        </InVar>
+        <InVar Name="TimeSecond">
+          <VarName>ARM1_timeSecond</VarName>
+          <Address>VD1346200</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="BufferMode">
+          <VarName>ARM1_bufferMode</VarName>
+          <Address>VD1346144</Address>
+          <VarType>USINT</VarType>
+        </InVar>
+        <InVar Name="TransitionParam1">
+          <VarName>ARM1_transParam1</VarName>
+          <Address>VD1346210</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+        <InVar Name="TransitionParam2">
+          <VarName>ARM1_transParam2</VarName>
+          <Address>VD1346214</Address>
+          <VarType>REAL</VarType>
+        </InVar>
+      </Input>
+      <Output Count="5">
+        <OutVar Name="Done">
+          <VarName>ARM1_MoveLineAbsDone</VarName>
+          <Address>M4064</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Busy">
+          <VarName>ARM1_MoveLineAbsBusy</VarName>
+          <Address>M4065</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Wait">
+          <VarName>ARM1_MoveLineAbsWait</VarName>
+          <Address>M4066</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="Error">
+          <VarName>ARM1_MoveLineAbsError</VarName>
+          <Address>M4067</Address>
+          <VarType>BOOL</VarType>
+        </OutVar>
+        <OutVar Name="ErrorID">
+          <VarName>ARM1_MoveLineAbsErrorID</VarName>
+          <Address>VD1346410</Address>
+          <VarType>UINT</VarType>
+        </OutVar>
+      </Output>
+      <MiddleVars Count="30">
+        <middleVAR>
+          <middleVARName>MC_MoveLinearAbsolute1</middleVARName>
+          <middleType>MC_MoveLinearAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsExe1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsDone1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsBusy1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsAct1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsCmdAbd1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsError1</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsErrorID1</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_MoveLinearAbsolute2</middleVARName>
+          <middleType>MC_MoveLinearAbsolute</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsExe2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsDone2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsBusy2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsAct2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsCmdAbd2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsError2</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>moveLineAbsErrorID2</middleVARName>
+          <middleType>UINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>lastExe</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>axesGroup</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>bufferMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>vel</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>acc</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>jerk</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>trainsitionMode</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>transitionParam1</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>transitionParam2</middleVARName>
+          <middleType>REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>MC_GroupReadActualPosition1</middleVARName>
+          <middleType>MC_GroupReadActualPosition</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>i</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>actTCP</middleVARName>
+          <middleType>ARRAY[1..6] OF REAL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>debug_print</middleVARName>
+          <middleType>BOOL</middleType>
+        </middleVAR>
+        <middleVAR>
+          <middleVARName>nouse_ub</middleVARName>
+          <middleType>USINT</middleType>
+        </middleVAR>
+      </MiddleVars>
+      <Start>False</Start>
+      <End>True</End>
+      <Size>200,72</Size>
+      <SetPoint>0</SetPoint>
+      <OpenPoint>0</OpenPoint>
+      <PinWidth>16</PinWidth>
+    </Object>
+    <LineSegments>
+      <Line StartIndex="4,1" EndIndex="4,3" />
+      <Line StartIndex="5,43" EndIndex="6,43" />
+      <Line StartIndex="5,38" EndIndex="6,38" />
+      <Line StartIndex="6,11" EndIndex="7,11" />
+      <Line StartIndex="20,3" EndIndex="7,3" />
+      <Line StartIndex="5,4" EndIndex="6,4" />
+      <Line StartIndex="3,3" EndIndex="4,3" />
+      <Line StartIndex="8,0" EndIndex="3,0" />
+      <Line StartIndex="19,28" EndIndex="20,28" />
+      <Line StartIndex="16,43" EndIndex="20,43" />
+      <Line StartIndex="18,23" EndIndex="20,23" />
+      <Line StartIndex="19,4" EndIndex="20,4" />
+      <Line StartIndex="19,0" EndIndex="20,0" />
+      <Line StartIndex="18,33" EndIndex="20,33" />
+      <Line StartIndex="18,18" EndIndex="20,18" />
+    </LineSegments>
+    <Comment type="Comment" />
+    <Script type="Script" />
+  </LadderDiagram>
+  <VarRoot>
+    <VAR>
+      <NULL>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_teachSpeed</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>1</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_bufferMode</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointSpeed</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointAcc</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointJerk</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_toolSpeed</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_toolAcc</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_toolJerk</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_timeMode</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_timeSecond</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_transParam</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_transParam1</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_transParam2</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stop</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_Stop</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopExe</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopDec</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>9000</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopJerk</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopDone</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stopErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveContinuous</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_MoveContinuous</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveContinuousSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stepEnable</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>FALSE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveContinuousBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveContinuousError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveContinuousErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J1Up</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J1Down</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J2Up</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J2Down</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J3Up</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J3Down</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J4Up</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J4Down</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J5Up</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J5Down</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J6Up</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_J6Down</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveTCPContinuous</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_MoveTCPContinuous</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveTCPContinuousSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stepLengthLine</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>1</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_stepLengthAngle</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>1</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_XUp</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_XDown</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_YUp</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_ZUp</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RXUp</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RYUp</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RZUp</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_YDown</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_ZDown</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RXDown</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RYDown</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RZDown</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_teachSpeedLine</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_teachSpeedAngle</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveTCPContinuousBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveTCPContinuousError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_moveTCPContinuousErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MovePTPAbs</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_MovePTPAbsolute</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsExe</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsCoord</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>2</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment> CS_MCS </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsTargetTCP</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsDone</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsWait</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveAbsErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRel</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_MovePTPRelative</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelExe</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelCoord</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>2</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment> CS_MCS </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelDistance</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelDone</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelWait</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PTPMoveRelErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLinearAbs</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_MoveLinearAbsolute</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsExe</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsTargetTCP</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsDone</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsWait</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineAbsErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJoint</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_MoveSingleJoint</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointNum</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointExe</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointIsAbs</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointTarget</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointDone</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveSingleJointErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLinearRel</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_MoveLinearRelative</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelExe</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelDistance</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelDone</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelBusy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelWait</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelError</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_MoveLineRelErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_TouchToMove</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTM_TouchToMove</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_TouchToMoveSW</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>TRUE</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_TouchToMoveEnable</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+      </NULL>
+    </VAR>
+    <VAR_INPUT />
+    <VAR_OUTPUT />
+    <VAR_IN_OUT />
+    <VAR_EXTERNAL />
+    <VAR_TEMP />
+    <VAR_CONSTANT />
+    <VAR_GLOBAL />
+    <Var_Code>PROGRAM ARM1_Motion
+
+VAR
+    ARM1_teachSpeed : REAL := 1; // 视教速度，默认10% 最大速度
+
+    ARM1_bufferMode : USINT;
+    ARM1_jointSpeed : REAL ;   // 关节速度
+    ARM1_jointAcc : REAL;      // 关节加速度
+    ARM1_jointJerk : REAL;
+    ARM1_toolSpeed : REAL;     // 工具速度
+    ARM1_toolAcc : REAL;       // 工具加速度
+    ARM1_toolJerk : REAL;
+    ARM1_timeMode : BOOL;
+    ARM1_timeSecond : REAL;
+    ARM1_transParam : REAL := 0;
+    ARM1_transParam1 : REAL := 0;
+    ARM1_transParam2 : REAL := 0;
+
+    ARM1_stop : VTM_Stop;
+        ARM1_stopSW : BOOL := TRUE;
+        ARM1_stopExe : BOOL;
+        ARM1_stopDec : REAL := 9000;    // 单轴最大减速度的90%
+        ARM1_stopJerk : REAL := 0;
+        ARM1_stopDone : BOOL;
+        ARM1_stopBusy : BOOL;
+        ARM1_stopError : BOOL;
+        ARM1_stopErrorID : UINT;
+    ARM1_moveContinuous : VTM_MoveContinuous;
+        ARM1_moveContinuousSW : BOOL := TRUE;
+        ARM1_stepEnable : BOOL := FALSE;
+        ARM1_moveContinuousBusy : BOOL;
+        ARM1_moveContinuousError : BOOL;
+        ARM1_moveContinuousErrorID : UINT;
+        ARM1_J1Up : BOOL;
+        ARM1_J1Down : BOOL;
+        ARM1_J2Up : BOOL;
+        ARM1_J2Down : BOOL;
+        ARM1_J3Up : BOOL;
+        ARM1_J3Down : BOOL;
+        ARM1_J4Up : BOOL;
+        ARM1_J4Down : BOOL;
+        ARM1_J5Up : BOOL;
+        ARM1_J5Down : BOOL;
+        ARM1_J6Up : BOOL;
+        ARM1_J6Down : BOOL;
+    ARM1_moveTCPContinuous : VTM_MOVETCPCONTINUOUS;
+        ARM1_moveTCPContinuousSW : BOOL := TRUE;
+        ARM1_stepLengthLine : REAL := 1;
+        ARM1_stepLengthAngle : REAL := 1;
+        ARM1_XUp : BOOL;
+        ARM1_XDown : BOOL;
+        ARM1_YUp : BOOL;
+        ARM1_ZUp : BOOL;
+        ARM1_RXUp : BOOL;
+        ARM1_RYUp : BOOL;
+        ARM1_RZUp : BOOL;
+        ARM1_YDown : BOOL;
+        ARM1_ZDown : BOOL;
+        ARM1_RXDown : BOOL;
+        ARM1_RYDown : BOOL;
+        ARM1_RZDown : BOOL;
+        ARM1_teachSpeedLine : REAL;
+        ARM1_teachSpeedAngle : REAL;
+        ARM1_moveTCPContinuousBusy : BOOL;
+        ARM1_moveTCPContinuousError : BOOL;
+        ARM1_moveTCPContinuousErrorID : UINT;
+    ARM1_MovePTPAbs : VTM_MovePTPAbsolute;
+        ARM1_PTPMoveAbsSW : BOOL := TRUE;
+        ARM1_PTPMoveAbsExe : BOOL;
+        ARM1_PTPMoveAbsCoord : USINT := 2(* CS_MCS *);
+        ARM1_PTPMoveAbsTargetTCP : ARRAY[1..6] OF REAL;
+        ARM1_PTPMoveAbsDone : BOOL;
+        ARM1_PTPMoveAbsBusy : BOOL;
+        ARM1_PTPMoveAbsWait : BOOL;
+        ARM1_PTPMoveAbsError : BOOL;
+        ARM1_PTPMoveAbsErrorID : UINT;
+    ARM1_PTPMoveRel : VTM_MovePTPRelative;
+        ARM1_PTPMoveRelSW : BOOL := TRUE;
+        ARM1_PTPMoveRelExe : BOOL;
+        ARM1_PTPMoveRelCoord : USINT := 2(* CS_MCS *);
+        ARM1_PTPMoveRelDistance : ARRAY[1..6] OF REAL;
+        ARM1_PTPMoveRelDone : BOOL;
+        ARM1_PTPMoveRelBusy : BOOL;
+        ARM1_PTPMoveRelWait : BOOL;
+        ARM1_PTPMoveRelError : BOOL;
+        ARM1_PTPMoveRelErrorID : UINT;
+    ARM1_MoveLinearAbs : VTM_MOVELINEARABSOLUTE;
+        ARM1_MoveLineAbsSW : BOOL := TRUE;
+        ARM1_MoveLineAbsExe : BOOL;
+        ARM1_MoveLineAbsTargetTCP : ARRAY[1..6] OF REAL;
+        ARM1_MoveLineAbsDone : BOOL;
+        ARM1_MoveLineAbsBusy : BOOL;
+        ARM1_MoveLineAbsWait : BOOL;
+        ARM1_MoveLineAbsError : BOOL;
+        ARM1_MoveLineAbsErrorID : UINT;
+    ARM1_MoveSingleJoint : VTM_MoveSingleJoint;
+        ARM1_MoveSingleJointSW : BOOL := TRUE;
+        ARM1_MoveSingleJointNum : USINT;
+        ARM1_MoveSingleJointExe : BOOL;
+        ARM1_MoveSingleJointIsAbs : BOOL;
+        ARM1_MoveSingleJointTarget : REAL;
+        ARM1_MoveSingleJointDone : BOOL;
+        ARM1_MoveSingleJointBusy : BOOL;
+        ARM1_MoveSingleJointError : BOOL;
+        ARM1_MoveSingleJointErrorID : UINT;
+    ARM1_MoveLinearRel : VTM_MoveLinearRelative;
+        ARM1_MoveLineRelSW : BOOL := TRUE;
+        ARM1_MoveLineRelExe : BOOL;
+        ARM1_MoveLineRelDistance : ARRAY[1..6] OF REAL;
+        ARM1_MoveLineRelDone : BOOL;
+        ARM1_MoveLineRelBusy : BOOL;
+        ARM1_MoveLineRelWait : BOOL;
+        ARM1_MoveLineRelError : BOOL;
+        ARM1_MoveLineRelErrorID : UINT;
+    ARM1_TouchToMove : VTM_TOUCHTOMOVE;
+        ARM1_TouchToMoveSW : BOOL := TRUE;
+        ARM1_TouchToMoveEnable : BOOL;
+END_VAR
+
+VAR_INPUT
+
+END_VAR
+
+VAR_OUTPUT
+
+END_VAR
+</Var_Code>
+  </VarRoot>
+</POU>

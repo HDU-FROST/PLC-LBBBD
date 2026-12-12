@@ -1,0 +1,736 @@
+<POU name="ARM1_Status" pageType="COMMON" language="ST" type="PROGRAM">
+  <STRoot>
+    <code>
+ARM1_ReadActualPosition(AxesGroup := ARM1_axesGroupNum,Enable := TRUE,CoordSystem := 1(* CS_ACS *),
+    AxesGroupOut =&gt; ,Valid =&gt; ARM1_RAP_Valid,Busy =&gt; ARM1_RAP_Busy,Error =&gt; ARM1_RAP_Error,ErrorID =&gt; ARM1_RAP_ErrorID,
+    Position =&gt; ARM1_actualJointAngles[1]);
+
+ARM1_ReadActualPosition(AxesGroup := ARM1_axesGroupNum,Enable := TRUE,CoordSystem := 2(* CS_MCS *),
+    AxesGroupOut =&gt; ,Valid =&gt; ARM1_RAP_Valid,Busy =&gt; ARM1_RAP_Busy,Error =&gt; ARM1_RAP_Error,ErrorID =&gt; ARM1_RAP_ErrorID,
+    Position =&gt; ARM1_actualTCP[1]);
+
+// - - - - - Motion 参数计算部分 - - - - - - -
+ARM1_teachSpeedLine := ARM1_teachSpeedLineMAX * ARM1_teachSpeed / 10;
+ARM1_teachSpeedAngle := ARM1_teachSpeedAngleMAX * ARM1_teachSpeed / 10;
+
+END_PROGRAM</code>
+  </STRoot>
+  <VarRoot>
+    <VAR>
+      <NULL>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_axesGroupNum</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>1</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_axisNumInGroup</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF USINT</dataType>
+          <initValue>5,6,7,8,9,10</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_axisBase</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_lnitialPosition</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>0,0,0,0,90,0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_gearRatios</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>2819504,2819503,1864135,1864135,2500392,1887437</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointMotorRevolution</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF UDINT</dataType>
+          <initValue>2819504,2819503,1864135,1864135,2500392,1887437</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointShaftRevolution</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF UDINT</dataType>
+          <initValue>1,1,1,1,1,1</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointOffsets</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF DINT</dataType>
+          <initValue>-37332468,37082747,51789267,86607154,-364920996,2293241</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointLimits</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..12] OF REAL</dataType>
+          <initValue>-120,120,-95,70,-60,90,-150,120,-130,140,-360,360</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_velLimits</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>50,50,50,50,50,100</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_accLimits</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>120,120,120,120,120,240</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_decLimits</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>120,120,120,120,120,240</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jerkLimits</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>1200,1200,1200,1200,1200,2400</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointDirections</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF SINT</dataType>
+          <initValue>1,-1,-1,-1,-1,-1</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_jointDirections_Word</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF INT</dataType>
+          <initValue>1,-1,-1,-1,-1,-1</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_DHA</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>0,90,518,0,0,0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_DHD</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..7] OF REAL</dataType>
+          <initValue>0,0,0,545,0,0,109</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_CouplingMat</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[0..63] OF REAL</dataType>
+          <initValue>0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_kinTransform</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>2</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment> PUMA_A6 </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_axisSum</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>USINT</dataType>
+          <initValue>6</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_teachSpeedLineMAX</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>100</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_teachSpeedAngleMAX</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>REAL</dataType>
+          <initValue>10</initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PLoader</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTMA6_LoadPara</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_PSaver</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>VTMA6_SavePara</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_actualJointAngles</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_actualTCP</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>ARRAY[1..6] OF REAL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_ReadActualPosition</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>MC_GroupReadActualPosition</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RAP_Valid</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RAP_Busy</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RAP_Error</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>BOOL</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+        <VarNode>
+          <varType>VAR</varType>
+          <varLimitedFlag>NULL</varLimitedFlag>
+          <varName>ARM1_RAP_ErrorID</varName>
+          <varAddressText>
+          </varAddressText>
+          <dataType>UINT</dataType>
+          <initValue>
+          </initValue>
+          <varAddress>
+          </varAddress>
+          <varSize />
+          <varComment>
+          </varComment>
+          <varexport>False</varexport>
+          <PR>False</PR>
+          <PM>False</PM>
+          <SR>False</SR>
+          <SM>False</SM>
+          <IR>False</IR>
+          <HR>False</HR>
+        </VarNode>
+      </NULL>
+    </VAR>
+    <VAR_INPUT />
+    <VAR_OUTPUT />
+    <VAR_IN_OUT />
+    <VAR_EXTERNAL />
+    <VAR_TEMP />
+    <VAR_CONSTANT />
+    <VAR_GLOBAL />
+    <Var_Code>PROGRAM ARM1_Status
+
+VAR
+    // 新模板里没有的旧参数
+    // ARM1_axisBase : USINT := 1;
+    
+    ARM1_axesGroupNum : USINT := 1;
+    ARM1_axisNumInGroup : ARRAY[1..6] OF USINT := [5,6,7,8,9,10];        // 轴组内轴号.???????
+    ARM1_axisBase : USINT := 0;
+    ARM1_lnitialPosition : ARRAY[1..6] OF REAL := [0,0,0,0,90,0];        // 轴组内各轴的初始位置（零位）
+    ARM1_gearRatios : ARRAY[1..6] OF REAL := [2819504,2819503,1864135,1864135,2500392,1887437];             // 齿轮比（计算结果，直接修改无效）
+    ARM1_jointMotorRevolution : ARRAY[1..6] OF UDINT := [2819504,2819503,1864135,1864135,2500392,1887437];  // 齿轮比（分子）
+    ARM1_jointShaftRevolution : ARRAY[1..6] OF UDINT := [1,1,1,1,1,1];  // 齿轮比（分母）
+    ARM1_jointOffsets : ARRAY[1..6] OF DINT := [-37332468,37082747,51789267,86607154,-364920996,2293241];           // 轴0点偏移
+    ARM1_jointLimits : ARRAY[1..12] OF REAL := [-120,120,-95,70,-60,90,-150,120,-130,140,-360,360];           // 轴上下限，单位：度
+    ARM1_velLimits : ARRAY[1..6] OF REAL := [50,50,50,50,50,100];              // 轴速度限制，单位：度/秒
+    ARM1_accLimits : ARRAY[1..6] OF REAL := [120,120,120,120,120,240];              // 轴加速度限制，单位：度/秒^2
+    ARM1_decLimits : ARRAY[1..6] OF REAL := [120,120,120,120,120,240];              // 轴减速度限制，单位：度/秒^2
+    ARM1_jerkLimits : ARRAY[1..6] OF REAL := [1200,1200,1200,1200,1200,2400];             // 轴加加速度限制，单位：度/秒^3
+    ARM1_jointDirections : ARRAY[1..6] OF SINT := [1,-1,-1,-1,-1,-1];        // 轴方向
+    ARM1_jointDirections_Word : ARRAY[1..6] OF INT := [1,-1,-1,-1,-1,-1];        // 轴方向
+    ARM1_DHA : ARRAY[1..6] OF REAL := [0,90,518,0,0,0];                    // DH-A参数
+    ARM1_DHD : ARRAY[1..7] OF REAL := [0,0,0,545,0,0,109];                    // DH-D参数
+    ARM1_CouplingMat : ARRAY[0..63] OF REAL := [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];// 耦合矩阵(8*8) CouplingMat[slave][master]=ratio.???????
+    ARM1_kinTransform : USINT := 2(* PUMA_A6 *);                         // 机械臂构型（正逆解模型选择）2:PUMA_A6 3:PUMA_A4 4:龙门3轴 5:SCARA6轴 6:SCARA4轴
+    ARM1_axisSum : USINT := 6;                              // 轴组内轴数量，必须与模型匹配
+    ARM1_teachSpeedLineMAX : REAL := 100;                     // 最大示教线速度
+    ARM1_teachSpeedAngleMAX : REAL := 10;                    // 最大示教角速度
+    ARM1_PLoader : VTMA6_LoadPara;
+    ARM1_PSaver  : VTMA6_SavePara;
+    
+    
+    ARM1_actualJointAngles : ARRAY[1..6] OF REAL;
+    ARM1_actualTCP : ARRAY[1..6] OF REAL;
+    ARM1_ReadActualPosition : MC_GroupReadActualPosition;
+        ARM1_RAP_Valid : BOOL;
+        ARM1_RAP_Busy : BOOL;
+        ARM1_RAP_Error : BOOL;
+        ARM1_RAP_ErrorID : UINT;
+END_VAR
+
+VAR_INPUT
+END_VAR
+
+VAR_OUTPUT
+END_VAR</Var_Code>
+  </VarRoot>
+</POU>
